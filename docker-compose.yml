@@ -84,7 +84,7 @@ services:
     restart: unless-stopped
 
   temporal-ui:
-    image: temporalio/ui:2.56.0
+    image: temporalio/ui:2.61.0
     container_name: atlas-temporal-ui
     depends_on:
       temporal:
@@ -98,7 +98,7 @@ services:
     restart: unless-stopped
 
   temporal-admin-tools:
-    image: temporalio/admin-tools:1.32
+    image: temporalio/admin-tools:1.33
     container_name: atlas-temporal-admin-tools
     profiles: ["tools"]
     depends_on:
@@ -195,7 +195,7 @@ services:
     restart: unless-stopped
 
   otel-collector:
-    image: otel/opentelemetry-collector-contrib:0.162.0-386
+    image: otel/opentelemetry-collector-contrib:0.167.0-386
     container_name: atlas-otel-collector
     profiles: ["tracing"]
     command: ["--config=/etc/otelcol/collector.yaml"]
